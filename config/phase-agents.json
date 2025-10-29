@@ -1,0 +1,50 @@
+{
+  "$schema": "phase-agents-schema-v1",
+  "description": "Phase-to-agent whitelist for issue orchestration enforcement",
+  "version": "1.0",
+  "phases": {
+    "discussion": {
+      "description": "Create and finalize implementation specification",
+      "allowed_agents": [
+        "spec-agent",
+        "spec-sync-validator"
+      ]
+    },
+    "execute": {
+      "description": "Break down spec into tasks and implement directly with real-time logging",
+      "allowed_agents": [
+        "implement-agent",
+        "task-decomposer"
+      ]
+    },
+    "validate": {
+      "description": "Verify implementation meets spec and works correctly",
+      "allowed_agents": [
+        "spec-sync-validator"
+      ]
+    },
+    "compact": {
+      "description": "Prepare clean changeset and extract organizational learning",
+      "allowed_agents": [
+        "compact-agent"
+      ]
+    },
+    "complete": {
+      "description": "Create PR and finalize issue",
+      "allowed_agents": [
+        "merge-agent"
+      ]
+    },
+    "cleanup": {
+      "description": "Remove worktree after completion",
+      "allowed_agents": [
+        "cleanup-agent"
+      ]
+    }
+  },
+  "validation": {
+    "strict_mode": true,
+    "block_unauthorized": true,
+    "log_all_attempts": true
+  }
+}

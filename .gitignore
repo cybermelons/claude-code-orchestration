@@ -1,0 +1,36 @@
+projects/
+todos/
+statsig/
+shell-snapshots/
+settings.local.json
+
+# Issue Orchestration Framework
+worktrees/
+.context/
+.validation-context.json
+.decompose-context.json
+.orchestration/edit-log.xml
+
+# SDK Migration
+node_modules/
+dist/
+coverage/
+*.log
+.env
+test-fixtures/
+*.bak
+**/*.bak/
+.context/
+worktrees/
+file-history/
+file-history/**/*
+file-history/*
+.credentials.json
+.context/
+worktrees/
+__pycache__/
+*.pyc
+.context/
+worktrees/
+.context/
+worktrees/
